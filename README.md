@@ -1,172 +1,130 @@
-<!--
-  GitHub Profile README — GaboX280
-  Theme: monochrome black and white cybersecurity
--->
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFFFFF,100:FFFFFF&text=GaboX280&fontColor=000000&fontSize=58&fontAlignY=38&desc=Cybersecurity%20%7C%20Offensive%20Security%20%7C%20Network%20Security&descAlignY=58&descSize=18&animation=twinkling" alt="GaboX280 — Cybersecurity, Offensive Security, Network Security" width="100%" />
-
-  <br/>
-
-  <a href="https://github.com/GaboX280"><img src="assets/github-badge.svg" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://linkedin.com/in/gabriel-villalobos-alpizar/"><img src="assets/linkedin-badge.svg" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://gabox280.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Portfolio" /></a>
+  <img src="assets/profile-hero.svg" alt="GaboX280 — Cybersecurity Engineering, Security Tooling, Network and Offensive Security" width="100%"/>
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Engineering+Student;Exploring+Offensive+%26+Network+Security;Building+Security+Tools+%26+Practical+Labs;Learn+by+building%2C+testing%2C+and+documenting" alt="Typing introduction" />
+  <a href="https://github.com/GaboX280"><img src="assets/github-badge.svg" alt="GitHub"/></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/gabriel-villalobos-alpizar/"><img src="assets/linkedin-badge.svg" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://gabox280.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Portfolio"/></a>
 
 </div>
 
 ---
 
-## `> whoami`
+## `> profile`
 
-I'm **Gabriel Villalobos Alpízar**, a Cybersecurity Engineering student at Universidad Fidélitas in Costa Rica, building practical skills in **offensive security, network security, and security tooling**.
+I'm **Gabriel Villalobos Alpízar**, a Cybersecurity Engineering student at Universidad Fidélitas in Costa Rica, focused on building practical foundations across cybersecurity while developing deeper skills in **security tooling, network security, and offensive security**.
 
-My approach is to build a broad cybersecurity foundation while developing deeper skills through hands-on projects, controlled labs, and technical documentation. I'm especially interested in understanding how systems and networks can be tested, secured, monitored, and improved.
+I learn by building, testing, documenting, and iterating. My projects explore security monitoring, endpoint configuration assessment, automation, and controlled hardware/security experiments.
 
-- `focus` → Offensive Security · Network Security
-- `building` → Security tools · Automation · Cybersecurity labs
-- `foundations` → Networking · Linux · Windows · Python
-- `mindset` → Learn it. Build it. Test it. Document it.
+- **Seeking:** Cybersecurity internship and junior-level learning opportunities
+- **Focus:** Security engineering · Network security · Offensive security
+- **Foundations:** Python · Linux · Windows · TCP/IP · Git · Testing
+- **Approach:** Reproducible labs, clear documentation, and evidence-driven claims
 
----
+## `> selected_work`
 
-## `> featured_projects`
-
-Selected projects focused on security tooling, system auditing, embedded development, and network fundamentals.
+Projects are ordered by their relevance to my current cybersecurity engineering direction. Status and scope are described conservatively; experimental or unvalidated functionality is not presented as production-ready.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>NexusSIEM</h3>
+      <h3><a href="https://github.com/GaboX280/NexusSIEM">NexusSIEM</a></h3>
       <strong>Security Monitoring & Automated Defense</strong>
-      <p>Linux security monitoring and alerting project with a Flask-based workflow, Microsoft Teams Adaptive Cards, and firewall response integrations.</p>
-      <p><sub>Python · Flask · Linux · Azure · SIEM · Automation</sub></p>
-      <a href="https://github.com/GaboX280/NexusSIEM">View repository</a>
+      <p>A Linux-focused academic security framework combining packet-based detection, system auditing, a Flask alert/dashboard workflow, Microsoft Teams notifications, and firewall-response integrations in controlled environments.</p>
+      <p><sub>Python · Flask · Scapy · Linux · Azure · UFW/iptables</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Atom-Hardening</h3>
-      <strong>Windows Security Auditing</strong>
-      <p>Python-based auditing tool that evaluates selected Windows security settings, normalizes findings, calculates a security score, and generates TXT, JSON, and HTML reports.</p>
-      <p><sub>Python · Windows · Security Auditing · Testing · CI</sub></p>
-      <a href="https://github.com/GaboX280/Atom-Hardening">View repository</a>
+      <h3><a href="https://github.com/GaboX280/Atom-Hardening">Atom-Hardening</a></h3>
+      <strong>Cross-platform Configuration Assessment</strong>
+      <p>Modular Windows and Linux security auditing. Normalizes checks into findings, computes a bounded security score, and generates TXT, JSON, and HTML reports. It audits; it does not automatically apply system changes.</p>
+      <p><sub>Python · Windows · Linux · pytest · Ruff · mypy · CI</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>DaemonHID</h3>
-      <strong>USB-HID & Embedded Systems</strong>
-      <p>Arduino-based hardware project exploring USB-HID demonstrations, Wi-Fi access point functionality, and a local web interface. Additional hardware modules remain under development and validation.</p>
-      <p><sub>Arduino UNO R4 WiFi · C++ · Embedded Systems · Wi-Fi</sub></p>
-      <a href="https://github.com/GaboX280/DaemonHID">View repository</a>
+      <h3><a href="https://github.com/GaboX280/DaemonHID">DaemonHID</a></h3>
+      <strong>Embedded Systems & USB-HID Exploration</strong>
+      <p>Arduino UNO R4 WiFi project exploring USB-HID demonstrations, a local wireless access point, and an HTTP status page. Optional display, microSD, and joystick modules remain subject to physical integration and validation.</p>
+      <p><sub>C++ · Arduino · USB-HID · Wi-Fi · HTTP</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Basic Port Scanner</h3>
-      <strong>TCP Network Reconnaissance</strong>
-      <p>Educational Python utility that uses sockets to check TCP port availability on a target host in controlled lab environments.</p>
-      <p><sub>Python · TCP/IP · Sockets · Networking</sub></p>
-      <a href="https://github.com/GaboX280/basic-port-scanner">View repository</a>
+      <h3><a href="https://github.com/GaboX280/basic-port-scanner">Basic Port Scanner</a></h3>
+      <strong>TCP Networking Fundamentals</strong>
+      <p>A small educational socket-based utility for understanding TCP port reachability and basic network reconnaissance in authorized lab environments.</p>
+      <p><sub>Python · TCP/IP · Sockets</sub></p>
     </td>
   </tr>
 </table>
 
-**Additional lab work**
+## `> labs_and_research`
 
-Custom Kali Linux CTF Lab ISO with a curated toolkit for network, web, password, forensics, reverse-engineering, and automation exercises.
+- **Kali CTF Lab:** isolated virtual lab environment and curated exercises spanning network, web, password, forensics, and reverse-engineering fundamentals.
+- **Hands-on practice:** controlled CTFs, networking exercises, Linux/Windows security checks, and technical notes as I progress.
 
----
-
-## `> tech_stack`
+## `> technical_toolkit`
 
 <div align="center">
-
   <h3>Development</h3>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,flask,sqlite,git,github,vscode&theme=dark" alt="Development technologies" />
-
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,flask,sqlite,git,github,vscode&theme=dark" alt="Development technologies"/>
   <h3>Systems & Infrastructure</h3>
-  <img src="https://skillicons.dev/icons?i=linux,windows,azure,arduino,bash&theme=dark" alt="Systems and infrastructure technologies" />
-
+  <img src="https://skillicons.dev/icons?i=linux,windows,azure,arduino,bash&theme=dark" alt="Systems and infrastructure technologies"/>
 </div>
 
-**Security areas:** Network fundamentals · TCP/IP · Linux security · Windows security auditing · Pentesting labs · Security monitoring · Firewall concepts · Defensive automation
+**Security practice:** Network fundamentals · TCP/IP · Linux security · Windows configuration auditing · SIEM concepts · Firewall concepts · Pentesting labs · Defensive automation
 
----
+## `> learning`
 
-## `> training_and_credentials`
+**Selected completed training**
+- TryHackMe — SEC0 and SEC1 learning paths
+- IBM SkillsBuild — Getting Started with Cybersecurity
+- IBM SkillsBuild — Security Operations Center in Practice
+- IBM SkillsBuild — Enterprise Security in Practice
+- Cisco Networking Academy — Introduction to Networks
+- Cisco Networking Academy — Routing and Switching Fundamentals
+- Cisco Networking Academy — Introduction to IoT
+- Python Essentials 1 & 2
+- Linux Essentials learning course
+- AWS Cloud Computing 101
+- Universidad Fidélitas — AI Strategies and Tools for University Study (12 hours)
 
-Selected completed courses and learning credentials:
+**Currently pursuing:** Fortinet learning and the Hack The Box CPTS learning path.
 
-- **TryHackMe** — SEC0 and SEC1
-- **IBM SkillsBuild** — Getting Started with Cybersecurity
-- **IBM SkillsBuild** — Security Operations Center in Practice
-- **IBM SkillsBuild** — Enterprise Security in Practice
-- **Cisco Networking Academy** — Introduction to Networks
-- **Cisco Networking Academy** — Routing and Switching Fundamentals
-- **Cisco Networking Academy** — Introduction to IoT
-- **Linux Essentials** — Learning course
-- **Python Institute / OpenEDG** — Python Essentials 1 and 2
-- **AWS** — Cloud Computing 101
+*Course completions and learning paths are intentionally distinguished from proctored professional certifications.*
 
-**Currently studying:** Fortinet cybersecurity and cloud fundamentals · Hack The Box CPTS learning path
+## `> current_direction`
 
-*Course completions and learning paths are listed separately from professional certification exams.*
+- Strengthen practical network security and offensive testing methodology in authorized environments.
+- Improve the quality, testability, and documentation of security tools.
+- Contribute useful fixes or documentation to established open-source security projects.
+- Publish concise lab writeups with scope, methodology, evidence, findings, and lessons learned.
 
----
-
-## `> currently_learning`
-
-- Developing practical offensive security skills through controlled labs and CTF exercises.
-- Deepening networking knowledge, including routing, switching, and network security.
-- Improving Python, Linux, and Windows security skills through hands-on projects.
-- Exploring security testing methodologies and responsible vulnerability research.
-- Continuing structured learning through Fortinet and Hack The Box.
-
----
-
-## `> github_activity`
+## `> activity`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GaboX280&show_icons=true&hide_border=true&bg_color=061426&title_color=FFFFFF&icon_color=FFFFFF&text_color=DCEBFA&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaboX280&layout=compact&hide_border=true&bg_color=061426&title_color=FFFFFF&text_color=DCEBFA" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GaboX280&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=FFFFFF&text_color=D0D0D0&rank_icon=github" alt="GitHub account statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaboX280&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=D0D0D0" alt="Most used languages"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=GaboX280&hide_border=true&background=0A0A0A&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="70%" />
-</div>
-
-<div align="center">
-
-  <h3>🏙️ GitHub Skyline</h3>
   <a href="https://gitcity.natrajx.in/GaboX280">
-    <img src="https://gitcity.natrajx.in/api/svg?u=GaboX280&theme=ocean" alt="GaboX280 GitHub contribution city — GitCity" width="100%" />
+    <img src="https://gitcity.natrajx.in/api/svg?u=GaboX280&theme=ocean" alt="GitHub contribution history visualization" width="100%"/>
   </a>
-  <sub>My GitHub contribution history visualized as a 3D city by GitCity.</sub>
-
 </div>
-
----
 
 ## `> connect`
 
-I'm interested in connecting with cybersecurity learners and professionals, exchanging technical knowledge, and collaborating on practical security projects.
+I'm interested in exchanging technical knowledge, collaborating on practical security projects, and learning from the cybersecurity community.
 
 <div align="center">
-  <a href="https://linkedin.com/in/gabriel-villalobos-alpizar/">
-    <img src="assets/linkedin-badge.svg" alt="Connect on LinkedIn" />
-  </a>
+  <a href="https://linkedin.com/in/gabriel-villalobos-alpizar/"><img src="assets/linkedin-badge.svg" alt="Connect on LinkedIn"/></a>
   &nbsp;
-  <a href="https://github.com/GaboX280">
-    <img src="assets/github-badge.svg" alt="Follow on GitHub" />
-  </a>
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:333333,100:000000" alt="" width="100%" />
-  <sub><code>explore • build • test • improve</code></sub>
+  <a href="https://github.com/GaboX280"><img src="assets/github-badge.svg" alt="Follow on GitHub"/></a>
+  &nbsp;
+  <a href="https://gabox280.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Portfolio"/></a>
+  <br/><br/>
+  <sub><code>explore · build · test · improve</code></sub>
 </div>
